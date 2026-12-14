@@ -1,1 +1,65 @@
 
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#101a36"/>
+      <stop offset="1" stop-color="#1a1240"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.82" cy="0.35" r="0.45">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.62" cy="0.95" r="0.4">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#c7d2fe"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#glowA)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#glowB)"/>
+
+  <g stroke="#93c5fd" stroke-opacity="0.28" stroke-width="1.2">
+    <path d="M830 70L940 50M830 70L940 130M830 70L940 210M830 150L940 50M830 150L940 130M830 150L940 210M830 230L940 130M830 230L940 210
+             M940 50L1050 90M940 50L1050 170M940 130L1050 90M940 130L1050 170M940 210L1050 90M940 210L1050 170
+             M1050 90L1140 130M1050 170L1140 130"/>
+  </g>
+  <g fill="#60a5fa">
+    <circle cx="830" cy="70" r="9" filter="url(#soft)" opacity="0.9"/><circle cx="830" cy="70" r="5"/>
+    <circle cx="830" cy="150" r="9" filter="url(#soft)" opacity="0.9"/><circle cx="830" cy="150" r="5"/>
+    <circle cx="830" cy="230" r="9" filter="url(#soft)" opacity="0.9"/><circle cx="830" cy="230" r="5"/>
+  </g>
+  <g fill="#818cf8">
+    <circle cx="940" cy="50" r="10" filter="url(#soft)" opacity="0.9"/><circle cx="940" cy="50" r="5.5"/>
+    <circle cx="940" cy="130" r="10" filter="url(#soft)" opacity="0.9"/><circle cx="940" cy="130" r="5.5"/>
+    <circle cx="940" cy="210" r="10" filter="url(#soft)" opacity="0.9"/><circle cx="940" cy="210" r="5.5"/>
+  </g>
+  <g fill="#a78bfa">
+    <circle cx="1050" cy="90" r="10" filter="url(#soft)" opacity="0.9"/><circle cx="1050" cy="90" r="5.5"/>
+    <circle cx="1050" cy="170" r="10" filter="url(#soft)" opacity="0.9"/><circle cx="1050" cy="170" r="5.5"/>
+  </g>
+  <circle cx="1140" cy="130" r="15" fill="#c084fc" filter="url(#soft)" opacity="0.95">
+    <animate attributeName="opacity" values="0.55;1;0.55" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1140" cy="130" r="7" fill="#e9d5ff"/>
+
+  <text x="64" y="112" font-size="58" font-weight="700" fill="url(#title)" letter-spacing="0.5">Ali Issa</text>
+  <rect x="66" y="134" width="120" height="4" rx="2" fill="url(#line)"/>
+  <text x="64" y="180" font-size="26" font-weight="600" fill="#e0e7ff">Machine Learning &amp; LLM Systems</text>
+  <text x="64" y="216" font-size="18" fill="#94a3b8">Applied Mathematics · Hochschule Mittweida · Germany</text>
+</svg>
