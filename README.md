@@ -1,70 +1,51 @@
-<h1 align="center">Hi, I'm Ali 👋</h1>
+# Ali Issa
 
-<p align="center">
-  <a href="https://github.com/aliissa824">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Applied+Mathematics+student;AI+%26+Machine+Learning+enthusiast;LLMs+%E2%80%A2+Fine-tuning+%E2%80%A2+Optimization;Turning+math+into+working+software" alt="Typing SVG" />
-  </a>
-</p>
+**Machine Learning & LLM Systems · Applied Mathematics at Hochschule Mittweida, Germany**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/aliissa824"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:aliissa824ai@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Based_in-Germany-000000?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Open_to-AI_Engineering_roles-2ea44f?style=for-the-badge" />
-</p>
+I build machine learning and LLM systems end to end: from collecting the data and designing the pipeline to evaluating, testing and deploying it. My work sits where research meets engineering, with a focus on evaluation that holds up outside the test set.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=aliissa824&style=flat-square&color=blue" alt="profile views" />
-</p>
+**Open to:** AI / ML engineering, research and working-student roles in Germany.
+
+[LinkedIn](https://www.linkedin.com/in/aliissa824) · [Email](mailto:aliissa824ai@gmail.com) · [Hugging Face](https://huggingface.co/aliissa824)
 
 ---
 
-### 🧑‍💻 About me
+## Selected work
 
-```python
-class Ali:
-    def __init__(self):
-        self.role     = "Applied Mathematics student and student researcher"
-        self.school   = "Hochschule Mittweida, Germany"
-        self.focus    = ["AI", "LLMs", "Machine Learning" , "Optimization"]
-        self.learning = ["Fine-tuning", "MLOps", "RAG", "Deutsch"]
+### HEGA · Handwritten Exam Grading Assistant
+*Internship and student research position, Hochschule Mittweida*
 
-    def motto(self):
-        return "Understand the math, then make it run."
-```
+A multimodal LLM framework that grades handwritten STEM exams against the professor's rubric. GPT-5.5, Gemini 3.8 Flash and Claude Sonnet 5.5 work together in the OCR and grading steps. Uncertain cases go to a human reviewer, and a calibration step adapts the grading to each examiner's style.
 
-- 🎓 Studying **Applied Mathematics** in Germany, with a background in computer science
-- 🧠 I like the point where **theory meets production**: models that are not just correct, but deployed
-- 🔬 Working in university research alongside my studies
-- 🛠️ Most at home in **Python**, building things end to end rather than leaving them in a notebook
-- 🌍 Grew up in Lebanon, now living and studying in Germany
+- Evaluated on **54 real handwritten exams** from two courses and two examiners
+- In the first study, **97% of grades within one point** of the examiner, with **90% of the grading automated**
+- FastAPI backend with a review interface for the examiner
+- Conference paper on the framework in preparation
 
----
+`Python` `OpenAI API` `Azure OpenAI` `Gemini API` `Anthropic API` `FastAPI` `JavaScript` `MathJax` `Jupyter` `LaTeX` · *code private (contains real data)*
 
-### 🛠️ Tech I work with
+### [German Academic AI-Text Detector](https://github.com/aliissa824/German-AI-Text-Detector-from-scratch)
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,fastapi,postgres,docker,linux,git,latex,azure&theme=dark" />
-</p>
+Classifies German academic text as human-written, AI-generated or AI-assisted. A 30,629-text dataset built from scratch, seven models compared (best: **96.9%** test accuracy), plus adversarial and behavioral tests that uncovered a hidden shortcut in the best models. Models public on Hugging Face.
 
-**Also:** LangChain · Hugging Face · Pandas · NumPy · WSL2
+`PyTorch` `Hugging Face Transformers` `scikit-learn` `pytest` `GitHub Actions`
 
 ---
 
-### 📊 GitHub in numbers
+## Other projects
 
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=aliissa824&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aliissa824&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+| Project | What it does | Tools |
+|---|---|---|
+| RAG study-rules assistant | Answers questions about a university's study and examination regulations in German, using retrieval-augmented generation over the official documents | Python, LLMs, vector search |
+| [Crime patterns in Chicago](https://github.com/aliissa824/Chicago-Crime-Data-Project) | Statistical analysis of 1.4 million crimes: hotspots, crime types, weekly patterns and an ARIMA forecast | R, statistics, time series |
 
 ---
 
-### 🤝 Get in touch
+## Skills
 
-I'm always open to a conversation about AI, mathematics, or interesting problems in general.
+- **Machine learning:** supervised learning, transformer fine-tuning, probability calibration, robustness and error analysis
+- **LLM systems:** multimodal pipelines, multi-model adjudication, retrieval-augmented generation, structured outputs, LLM evaluation
+- **Statistics:** hypothesis testing, inter-rater agreement, time-series analysis
+- **Engineering:** Python, PyTorch, Hugging Face, scikit-learn, FastAPI, Docker, Git, CI with GitHub Actions, pytest
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/aliissa824">LinkedIn</a> ·
-  <a href="mailto:aliissa824ai@gmail.com">Email</a>
-</p>
+**Languages:** Arabic · English · German
